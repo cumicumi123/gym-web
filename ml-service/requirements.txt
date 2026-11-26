@@ -7,3 +7,5 @@ joblib==1.6.0
 matplotlib==3.11.2
 # Diperlukan untuk membaca pickle pandas 3 (Index dengan dtype string).
 pyarrow
+# Demo antarmuka (streamlit_app.py) saat deploy ke Streamlit Community Cloud.
+streamlit==1.67.0
